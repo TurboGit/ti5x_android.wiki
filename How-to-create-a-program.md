@@ -4,10 +4,10 @@ The good news is that TI-5x comes with a set of Python script to do that directl
 
 Let's have a simple example with the following program:
 
-> +
-> 1
-> =
-> R/S
+` +`
+` 1`
+` =`
+` R/S`
 
 That is a program which just adds one to the typed number. To create a _plusone.ti5p_ program:
 
