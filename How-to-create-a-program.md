@@ -20,4 +20,4 @@ That's all. You now have _plusone.ti5p_ file in the current directory. Just uplo
 
 Note that it is possible to create a card and an help file for the program. The card is an XML file (see example in the repository) and the help message an HTML file. Then just call makeprog:
 
-> makeprog plusone.ti5p cardsrc00=pluone.xml progsrc00=prog help00=plusone.html
+> makeprog plusone.ti5p cardsrc00=plusone.xml progsrc00=prog help00=plusone.html
