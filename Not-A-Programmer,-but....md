@@ -1,4 +1,4 @@
-# Notes for Non-Programmers (NotAProgrammer)
+# Notes for Non-Programmers
 
 This document is intended for users who are not familiar with programming but want to understand the technical aspects of the TI5x Android app, especially regarding loading programs from the Download folder on newer Android versions.
 
