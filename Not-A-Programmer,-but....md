@@ -17,6 +17,7 @@ If you’re unhappy with this limitation, you have options:
 - If you’re not a programmer (like me), you can use an **AI with a CLI interface** to help fix the issue.
 
 I accomplished this with assistance from **Mistral (devstral-2)** and **Vibe**.
+Ask Mistral (vibe) what to load i Android Studio, to open an "build" the right files.
 
 ---
 
