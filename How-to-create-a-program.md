@@ -16,7 +16,7 @@ That is a program which just adds one to the typed number. To create a _plusone.
 
 > makeprog plusone.ti5p progsrc00=prog
 
-That's all. You now have _plusone.ti5p_ file in the current directory. Just upload it into your phone under the **Android/Data/net.obry.ti5x/files/Programs** directory (Programs should be created the first time). Now start the calculator on your Android Phone and access the "Load Program..." menu, the new program should be accessible.
+That's all. You now have _plusone.ti5p_ file in the current directory. Just upload it into your phone under the **Documents/Ti5x/Programs** directory (Programs should be created the first time). Now start the calculator on your Android Phone and access the "Load Program..." menu, the new program should be accessible.
 
 Note that it is possible to create a card and an help file for the program. The card is an XML file (see example in the repository) and the help message an HTML file. Then just call makeprog:
 
